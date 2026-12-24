@@ -7,7 +7,11 @@
   <a href="https://unify-social.app"><img src="assets/btn-unify.svg" height="44" alt="See Unify live"></a>
 </p>
 
-I'm a third-year IT undergraduate at the **University of Moratuwa**, Sri Lanka. I build for the web, for phones and for the servers behind them, and my favourite problem is making sign-in safe and simple. These are real screens from things I've worked on. **Click a project to open it.**
+<p><img src="assets/about.svg" width="100%" alt="About me. I'm a third-year IT undergraduate at the University of Moratuwa. I like taking an idea all the way: the screens people touch, the servers behind them, and the sign-in that keeps them safe. BSc in Information Technology. Editor at INTECS. Sri Lanka. Looking for an internship."></p>
+
+<p><img src="assets/enjoy.svg" width="100%" alt="What I enjoy building. Safe sign-in with OAuth 2.0, JWT and user roles, seen in SwiftDrop. Full-stack web with React, APIs and SQL, seen in Unify. Mobile apps that still work offline, seen in Dishy. Live systems on sockets, seen in NeonGrid Arena."></p>
+
+**These are real screens from things I've worked on. Click a project to open it.**
 
 <a href="https://github.com/Shehan-Dinusha/BitCraft_SwiftDrop"><img src="assets/swiftdrop.webp" width="100%" alt="SwiftDrop, a courier platform for Sri Lanka built by a team of ten. I built Google sign-in with OAuth 2.0, signed JWTs and role-based access. Java, Spring Boot, React, PostgreSQL."></a>
 
@@ -22,10 +26,17 @@ I'm a third-year IT undergraduate at the **University of Moratuwa**, Sri Lanka. 
 
 <a href="https://github.com/Shehan-Dinusha/Omi-The-Trumps"><img src="assets/origin.svg" width="100%" alt="Where it all started. In first year, our team put the card game Omi on a Raspberry Pi and an LED matrix, with ESP32 scoring. Python, Raspberry Pi, ESP32, RFID."></a>
 
-<p><img src="assets/stack.svg" width="100%" alt="What I build with: Java, Spring Boot, TypeScript, JavaScript, React, React Native, Redux, Node.js, Express, PostgreSQL, Python, Tailwind, Raspberry Pi, ESP32"></p>
+<p><img src="assets/stack.svg" width="100%" alt="What I build with. Languages: Java, TypeScript, JavaScript, Python. Web and mobile: React, React Native, Redux, Tailwind. Backend and data: Spring Boot, Node.js, Express, PostgreSQL. Hardware and tools: Raspberry Pi, ESP32, Git, GitHub"></p>
 
 <p><img src="assets/skyline.svg" width="100%" alt="My year on GitHub, drawn as a 3D city. Each tower is one day of contributions."></p>
 
+<p><img src="assets/numbers.svg" width="100%" alt="7 days in a row, my best streak this year. 113 commits to Dishy in December. 10 people on the SwiftDrop team. Languages in Dishy and NeonGrid Arena: TypeScript 49%, Java 25%, JavaScript 12%, CSS 9%, HTML 4%."></p>
+
 <p><img src="assets/intecs.svg" width="100%" alt="Beyond code: editor at INTECS. Committee member 2024 to 2025, assistant editor 2025 to 2026, editor 2026 to 2027."></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dhanujaya-wijerathne-2013622a5"><img src="assets/c-linkedin.svg" width="49%" alt="Find me on LinkedIn"></a>
+  <a href="mailto:dhanujayanimsara@gmail.com"><img src="assets/c-email.svg" width="49%" alt="Send me an email at dhanujayanimsara@gmail.com"></a>
+</p>
 
 <a href="https://www.linkedin.com/in/dhanujaya-wijerathne-2013622a5"><img src="assets/closing.svg" width="100%" alt="Let's build something. Open to software engineering internships."></a>
