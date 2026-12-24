@@ -13,16 +13,17 @@
 
 **These are real screens from things I've worked on. Click a project to open it.**
 
-<a href="https://github.com/Shehan-Dinusha/BitCraft_SwiftDrop"><img src="assets/swiftdrop.webp" width="100%" alt="SwiftDrop, a courier platform for Sri Lanka built by a team of ten. I built Google sign-in with OAuth 2.0, signed JWTs and role-based access. Java, Spring Boot, React, PostgreSQL."></a>
+<a href="https://github.com/Shehan-Dinusha/BitCraft_SwiftDrop"><img src="assets/p-swiftdrop.svg" width="100%" alt="SwiftDrop. Deliveries across Sri Lanka. My part: Google sign-in with OAuth 2.0, Signed JWTs that can be revoked, Access based on your role. Team of ten. Java, Spring Boot, React, PostgreSQL."></a>
 
 <a href="https://github.com/Shehan-Dinusha/BitCraft_SwiftDrop"><img src="assets/signin.svg" width="100%" alt="What happens when you sign in: the React app sends you to Google, Google confirms who you are, the auth service issues a signed JWT, the API gateway checks the token, and your role decides access."></a>
 
-<p align="center">
-  <a href="https://github.com/Dhanujaya738/dishy-app"><img src="assets/dishy.webp" width="49%" alt="Dishy, recipes worth cooking, even offline. Share any dish by link or QR code. React Native, TypeScript, Redux."></a>
-  <a href="https://omi-ceylon.expo.app"><img src="assets/omi-ceylon.webp" width="49%" alt="Omi Ceylon, Sri Lanka's card game on your phone. Play the computer or your friends. Built with Claude Code."></a>
-  <a href="https://unify-social.app"><img src="assets/unify.webp" width="49%" alt="Unify, campus life in one place. I built the admin dashboard and post boosting. React, Node.js, Express, PostgreSQL."></a>
-  <a href="https://github.com/Dhanujaya738/Neongrid-Arena"><img src="assets/neongrid.webp" width="49%" alt="NeonGrid Arena, live multiplayer Ultimate Tic-Tac-Toe on a Java server with no frameworks."></a>
-</p>
+<a href="https://github.com/Dhanujaya738/dishy-app"><img src="assets/p-dishy.svg" width="100%" alt="Dishy. Find it. Cook it. Share it. Favourites that work offline, Share by link or QR code, Light and dark mode. React Native, TypeScript, Redux."></a>
+
+<a href="https://omi-ceylon.expo.app"><img src="assets/p-omi.svg" width="100%" alt="Omi Ceylon. Sri Lanka's own card game. Beat the computer at 3 levels, Play friends online, In Sinhala and English. Built with Claude Code."></a>
+
+<a href="https://unify-social.app"><img src="assets/p-unify.svg" width="100%" alt="Unify. Campus life in one place. My part: Admin dashboard, Moderation tools, Post boosting. React, Node.js, Express, PostgreSQL."></a>
+
+<a href="https://github.com/Dhanujaya738/Neongrid-Arena"><img src="assets/p-neon.svg" width="100%" alt="NeonGrid Arena. Tic-Tac-Toe, live and multiplayer. Java server, no frameworks, Quick match and friend rooms, A bot with three levels. Java NIO, WebSocket, TCP, UDP."></a>
 
 <a href="https://github.com/Shehan-Dinusha/Omi-The-Trumps"><img src="assets/origin.svg" width="100%" alt="Where it all started. In first year, our team put the card game Omi on a Raspberry Pi and an LED matrix, with ESP32 scoring. Python, Raspberry Pi, ESP32, RFID."></a>
 
